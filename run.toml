@@ -1,0 +1,13 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'release'
+release = 'cargo build --release --locked -p secrets-server' # Build the production server binary locally.
+debug = 'cargo build --locked -p secrets-server' # Build the debug server binary locally.
+
+[test]
+default = 'unit'
+unit = 'cargo test --workspace --lib --bins' # Run workspace unit tests.
+integration = 'cargo test -p secrets-server --test integration' # Requires the configured local Secrets server (see README).
+
+[examples]
+unavailable = 'No standalone example is checked in. See README.md for the local server walkthrough.'

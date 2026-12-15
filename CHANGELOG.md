@@ -9,6 +9,10 @@ commit messages.
 
 ## [Unreleased]
 
+### Added
+
+- Root `run.sh` menu and `run.toml` defaults for building and testing Secrets.
+
 ## [1.3.1] — 2026-11-17
 
 ### Added

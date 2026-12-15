@@ -409,6 +409,9 @@ above.
 
 ## Testing
 
+Use `./run.sh` for the project task menu or `./run.sh --help` for commands
+and defaults from [`run.toml`](run.toml).
+
 ```bash
 cargo test --workspace --lib --bins
 ```
